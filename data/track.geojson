@@ -7356,6 +7356,390 @@
         "sog": 4.5,
         "cog": 4.5
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [14.041674631791814, 38.04313192039308]
+      },
+      "properties": {
+        "timestamp": "2026-09-11T02:55:00.000Z",
+        "sog": 4.5,
+        "cog": 4.5
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [13.988959055201164, 38.049360873732255]
+      },
+      "properties": {
+        "timestamp": "2026-09-11T02:56:00.000Z",
+        "sog": 4.5,
+        "cog": 4.5
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [13.802081851181075, 38.02817452801844]
+      },
+      "properties": {
+        "timestamp": "2026-09-11T02:57:00.000Z",
+        "sog": 4.5,
+        "cog": 4.5
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [13.72877847358777, 37.98134790945962]
+      },
+      "properties": {
+        "timestamp": "2026-09-11T02:58:00.000Z",
+        "sog": 4.5,
+        "cog": 4.5
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [13.715041537129418, 37.982036062083424]
+      },
+      "properties": {
+        "timestamp": "2026-09-11T02:59:00.000Z",
+        "sog": 4.5,
+        "cog": 4.5
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [13.728702561099706, 37.98559359781994]
+      },
+      "properties": {
+        "timestamp": "2026-09-11T03:00:00.000Z",
+        "sog": 4.5,
+        "cog": 4.5
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [13.551844426315737, 38.12344000655503]
+      },
+      "properties": {
+        "timestamp": "2026-09-11T03:01:00.000Z",
+        "sog": 4.5,
+        "cog": 4.5
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [13.32703813395288, 38.23759958105466]
+      },
+      "properties": {
+        "timestamp": "2026-09-11T03:02:00.000Z",
+        "sog": 4.5,
+        "cog": 4.5
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [13.078358605291331, 38.23447430442702]
+      },
+      "properties": {
+        "timestamp": "2026-09-11T03:03:00.000Z",
+        "sog": 4.5,
+        "cog": 4.5
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [12.749492287354101, 38.186041472522554]
+      },
+      "properties": {
+        "timestamp": "2026-09-11T03:04:00.000Z",
+        "sog": 4.5,
+        "cog": 4.5
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [12.736114945220477, 38.18031650635323]
+      },
+      "properties": {
+        "timestamp": "2026-09-11T03:05:00.000Z",
+        "sog": 4.5,
+        "cog": 4.5
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [12.732581978576814, 38.181457738396176]
+      },
+      "properties": {
+        "timestamp": "2026-09-11T03:06:00.000Z",
+        "sog": 4.5,
+        "cog": 4.5
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [12.738554526826599, 38.18081629991599]
+      },
+      "properties": {
+        "timestamp": "2026-09-11T03:07:00.000Z",
+        "sog": 4.5,
+        "cog": 4.5
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [12.73627408876772, 38.19403127401812]
+      },
+      "properties": {
+        "timestamp": "2026-09-11T03:08:00.000Z",
+        "sog": 4.5,
+        "cog": 4.5
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [11.13316106948274, 38.73861372191367]
+      },
+      "properties": {
+        "timestamp": "2026-09-11T03:09:00.000Z",
+        "sog": 4.5,
+        "cog": 4.5
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [9.493525158521246, 39.078693408684394]
+      },
+      "properties": {
+        "timestamp": "2026-09-11T03:10:00.000Z",
+        "sog": 4.5,
+        "cog": 4.5
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [9.488716398639111, 39.119064557695175]
+      },
+      "properties": {
+        "timestamp": "2026-09-11T03:11:00.000Z",
+        "sog": 4.5,
+        "cog": 4.5
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [9.503325136153272, 39.125924271261006]
+      },
+      "properties": {
+        "timestamp": "2026-09-11T03:12:00.000Z",
+        "sog": 4.5,
+        "cog": 4.5
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [8.586223866269398, 38.72698226920496]
+      },
+      "properties": {
+        "timestamp": "2026-09-11T03:13:00.000Z",
+        "sog": 4.5,
+        "cog": 4.5
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [8.59050457676638, 38.926518057049094]
+      },
+      "properties": {
+        "timestamp": "2026-09-11T03:14:00.000Z",
+        "sog": 4.5,
+        "cog": 4.5
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [8.615259203544346, 38.946407938011156]
+      },
+      "properties": {
+        "timestamp": "2026-09-11T03:15:00.000Z",
+        "sog": 4.5,
+        "cog": 4.5
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [8.405292771604847, 38.912522267408846]
+      },
+      "properties": {
+        "timestamp": "2026-09-11T03:16:00.000Z",
+        "sog": 4.5,
+        "cog": 4.5
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [8.314927155750805, 39.013394463538624]
+      },
+      "properties": {
+        "timestamp": "2026-09-11T03:17:00.000Z",
+        "sog": 4.5,
+        "cog": 4.5
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [8.318556734655521, 39.14458446202001]
+      },
+      "properties": {
+        "timestamp": "2026-09-11T03:18:00.000Z",
+        "sog": 4.5,
+        "cog": 4.5
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [8.310244160381133, 39.146816482496725]
+      },
+      "properties": {
+        "timestamp": "2026-09-11T03:19:00.000Z",
+        "sog": 4.5,
+        "cog": 4.5
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [8.319029894367972, 39.14516104436162]
+      },
+      "properties": {
+        "timestamp": "2026-09-11T03:20:00.000Z",
+        "sog": 4.5,
+        "cog": 4.5
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [8.31014849225492, 39.19077487512429]
+      },
+      "properties": {
+        "timestamp": "2026-09-11T03:21:00.000Z",
+        "sog": 4.5,
+        "cog": 4.5
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [5.479018857315415, 39.83015114935244]
+      },
+      "properties": {
+        "timestamp": "2026-09-11T03:22:00.000Z",
+        "sog": 4.5,
+        "cog": 4.5
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [4.30779394088384, 39.868450364220806]
+      },
+      "properties": {
+        "timestamp": "2026-09-11T03:23:00.000Z",
+        "sog": 4.5,
+        "cog": 4.5
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [4.307899431484859, 39.871863095167086]
+      },
+      "properties": {
+        "timestamp": "2026-09-11T03:24:00.000Z",
+        "sog": 4.5,
+        "cog": 4.5
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [4.3065997851256, 39.87633428883767]
+      },
+      "properties": {
+        "timestamp": "2026-09-11T03:25:00.000Z",
+        "sog": 4.5,
+        "cog": 4.5
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [4.308526846961729, 39.878277447595615]
+      },
+      "properties": {
+        "timestamp": "2026-09-11T03:26:00.000Z",
+        "sog": 4.5,
+        "cog": 4.5
+      }
     }
   ]
 }
